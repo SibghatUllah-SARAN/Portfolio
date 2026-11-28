@@ -11,19 +11,28 @@
 <body>
 
     <header>
-        <nav class="navbar">
-            <a href="index.html" class="logo">M. Sibghat<span>Ullah</span></a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="education.html">Education</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="services.html" class="active">Services</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">M. Sibghat<span>Ullah</span></a>
+
+        <!-- 3-Line Hamburger Button (Visible on mobile screens) -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <!-- Navigation Links (Make sure to add class="active" to the current page link so it glows) -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
 
     <main class="container">
         <h1 class="page-title">30+ Services Under One Roof</h1>
@@ -38,49 +47,49 @@
                 <div class="overview-card">
                     <span class="overview-number">01</span>
                     <h3>What Services We Provide</h3>
-                    <p>Over 30 specialized services including WhatsApp AI Agents, Python/C++/JS/SQL Final Year Projects, ML Research Models, Web Development, Mathematical & Multi-Disciplinary Theses, Plagiarism Reports, Graphic Design, Video Editing, and Digital Ads.</p>
+                    <p>30+ specialized services spanning WhatsApp AI Agents, Python/C++/JS/SQL Final Year Projects, ML Models, Web Development, Mathematical & Multi-Disciplinary Theses, Plagiarism Checks, Design, Video Editing, and Digital Ads.</p>
                 </div>
 
                 <!-- 2. What problems you can solve -->
                 <div class="overview-card">
                     <span class="overview-number">02</span>
                     <h3>What Problems We Solve</h3>
-                    <p>We eliminate tight academic deadlines, complex mathematical & coding bottlenecks, high plagiarism scores, unorganized Excel datasets, manual customer support replies, and low online business visibility.</p>
+                    <p>We resolve tight academic deadlines, complex math and coding challenges, high similarity scores, unorganized datasets, manual customer support, and low online visibility.</p>
                 </div>
 
                 <!-- 3. How customers can hire you -->
                 <div class="overview-card">
                     <span class="overview-number">03</span>
                     <h3>How Customers Can Hire Us</h3>
-                    <p>Browse our services below, click <strong>Explore</strong> to inspect details, and hit <strong>Contact Now</strong> (or message directly on WhatsApp/Email) with your project requirements and deadline to get started immediately.</p>
+                    <p>Browse the catalog below, click <strong>Explore</strong> for full specifications, and select <strong>Contact Now</strong> (or reach out via WhatsApp/Email) with your requirements and deadline.</p>
                 </div>
 
                 <!-- 4. How much your services might cost -->
                 <div class="overview-card">
                     <span class="overview-number">04</span>
                     <h3>How Much Services Might Cost</h3>
-                    <p>Pricing is flexible and student- and business-friendly—starting from affordable task-based rates for CVs, math problems, and data entry, up to custom quotes for full-stack websites, AI agents, and complete theses.</p>
+                    <p>Flexible, transparent pricing tailored for students and businesses—from affordable task-based rates for CVs, problem sets, and data entry to custom quotes for websites, AI agents, and theses.</p>
                 </div>
 
                 <!-- 5. How customers can communicate with you -->
                 <div class="overview-card">
                     <span class="overview-number">05</span>
                     <h3>How You Can Communicate</h3>
-                    <p>Direct, fast 1-on-1 communication via WhatsApp (<strong>+92 315 4813539</strong>) or Email (<strong>greatsibghat65@gmail.com</strong>) with regular milestone previews throughout your project.</p>
+                    <p>Direct 1-on-1 communication via WhatsApp (<strong>+92 315 4813539</strong>) or Email (<strong>SibghatUllah8488@gmail.com</strong>) with regular milestone updates.</p>
                 </div>
 
                 <!-- 6. How they can trust your work -->
                 <div class="overview-card">
                     <span class="overview-number">06</span>
                     <h3>How You Can Trust Our Work</h3>
-                    <p>Every academic document is verified with official plagiarism & grammar checks authenticated by scholars, while software/AI projects come with clean source code, live demos, and free revisions.</p>
+                    <p>Academic documents include official plagiarism and scholarly grammar verification, while software and AI deliverables include clean source code, live demos, and revisions.</p>
                 </div>
 
                 <!-- 7. How they will receive their completed project -->
                 <div class="overview-card">
                     <span class="overview-number">07</span>
                     <h3>How You Receive Completed Work</h3>
-                    <p>Delivered directly to your WhatsApp or Email in your preferred format—Word/LaTeX/PDF, PPTX, Excel sheets, GitHub repositories, ZIP archives, or live deployed web links.</p>
+                    <p>Delivered via WhatsApp or Email in your required format—Word, LaTeX, PDF, PPTX, Excel, GitHub repositories, ZIP archives, or live web deployments.</p>
                 </div>
             </div>
         </section>
@@ -114,7 +123,7 @@
             <p>Have a custom requirement or urgent deadline? Reach out directly and get a quick response.</p>
             <div class="cta-links">
                 <a href="https://wa.me/+923154813539" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp Now</a>
-                <a href="mailto:greatsibghat65@gmail.com" class="btn btn-secondary">Mail Now</a>
+                <a href="mailto:SibghatUllah8488@gmail.com" class="btn btn-secondary">Mail Now</a>
             </div>
         </section>
     </main>
@@ -149,7 +158,7 @@
                     </div>
                     <div class="modal-buttons">
                         <a id="modalContactBtn" href="contact.html" target="_blank" rel="noopener" class="btn-card btn-contact">Contact Now</a>
-                        <a id="modalOrderBtn" href="mailto:greatsibghat65@gmail.com" class="btn-card btn-explore">Book Service</a>
+                        <a id="modalOrderBtn" href="mailto:SibghatUllah8488@gmail.com" class="btn-card btn-explore">Book Service</a>
                     </div>
                 </div>
             </div>
@@ -170,7 +179,7 @@
         const SITE_CONFIG = {
             footerDate: "2026", // Change to any year or date string e.g. "November 2026"
             whatsappNumber: "+923154813539",
-            emailAddress: "greatsibghat65@gmail.com"
+            emailAddress: "SibghatUllah8488@gmail.com"
         };
 
         document.getElementById("footerDate").textContent = SITE_CONFIG.footerDate;
@@ -640,6 +649,24 @@
         // Initial Render
         renderServices();
     </script>
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
 
+    menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("active");
+        menuToggle.classList.toggle("open", isOpen);
+        menuToggle.setAttribute("aria-expanded", isOpen);
+    });
+
+    // Close mobile menu automatically when a link is clicked
+    navLinks.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            navLinks.classList.remove("active");
+            menuToggle.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+</script>
 </body>
 </html>
