@@ -149,31 +149,112 @@
             flex-direction: column;
             gap: 2rem;
         }
+
+        /* ==========================================================================
+   RESPONSIVE 3-LINE HAMBURGER MENU
+   ========================================================================== */
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1100;
+}
+
+.menu-toggle .bar {
+    width: 100%;
+    height: 2.5px;
+    background-color: var(--text-primary);
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+/* Animate 3 lines into an 'X' when open */
+.menu-toggle.open .bar:nth-child(1) {
+    transform: translateY(8.75px) rotate(45deg);
+}
+
+.menu-toggle.open .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.open .bar:nth-child(3) {
+    transform: translateY(-8.75px) rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+    }
+
+    .navbar {
+        position: relative;
+    }
+
+    .navbar .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--bg-card);
+        border-bottom: 1px solid var(--border-color);
+        padding: 1rem 1.5rem 1.5rem;
+        gap: 0.75rem;
+        box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.35);
+    }
+
+    .navbar .nav-links.active {
+        display: flex;
+    }
+
+    .navbar .nav-links li a {
+        display: block;
+        padding: 0.45rem 0;
+        font-size: 1rem;
+    }
+}
     </style>
 </head>
 <body>
 
-    <header>
-        <nav class="navbar">
-            <a href="index.html" class="logo">M. Sibghat<span>Ullah</span></a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="education.html">Education</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="contact.html" class="active">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+   <header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">M. Sibghat<span>Ullah</span></a>
+
+        <!-- 3-Line Hamburger Button (Visible on mobile screens) -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <!-- Navigation Links (Make sure to add class="active" to the current page link so it glows) -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+</header>
 
     <main class="container">
         <!-- Hero Section -->
         <div class="contact-hero">
             <span class="badge-pill">Let's Connect</span>
             <h1>Let's Build Something Great.</h1>
-            <p>Have a project, an idea, or an opportunity? I'd love to hear from you. Let's turn your vision into reality.</p>
+            <p>Have a project, research inquiry, or collaboration opportunity? Reach out to turn your vision into reality.</p>
             <div class="hero-actions">
                 <a href="#contact-form-section" class="btn btn-primary">Contact Me</a>
                 <a href="services.html" class="btn btn-secondary">Explore Services</a>
@@ -182,9 +263,9 @@
 
         <!-- Top 3 Info Cards -->
         <div class="info-cards-grid">
-            <a href="mailto:greatsibghat65@gmail.com" class="info-card-item">
+            <a href="mailto:SibghatUllah8488@gmail.com" class="info-card-item">
                 <span class="info-label">📧 Email Me</span>
-                <span class="info-value">greatsibghat65@gmail.com</span>
+                <span class="info-value">SibghatUllah8488@gmail.com</span>
             </a>
             <a href="https://wa.me/+923154813539" target="_blank" rel="noopener" class="info-card-item">
                 <span class="info-label">💬 WhatsApp</span>
@@ -322,6 +403,25 @@
             window.open(whatsappUrl, '_blank');
         });
     </script>
+    <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("active");
+        menuToggle.classList.toggle("open", isOpen);
+        menuToggle.setAttribute("aria-expanded", isOpen);
+    });
+
+    // Close mobile menu automatically when a link is clicked
+    navLinks.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            navLinks.classList.remove("active");
+            menuToggle.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+</script>
 
 </body>
 </html>
